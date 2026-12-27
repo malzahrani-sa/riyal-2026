@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" style="background:#08101f"><!-- Original work by Mohammed Alzahrani, December 2026 --><head><meta charset="utf-8">
+<html lang="en" dir="ltr" style="background:#040f25"><!-- Original work by Mohammed Alzahrani, December 2026 --><head><meta charset="utf-8">
 <title>Where was the riyal spent in 2026?</title>
 <meta name="description" content="Choose your activity and see which Saudi cities spend the most on it. An interactive analysis of point of sale spending in Saudi Arabia in 2026.">
 <meta name="author" content="Mohammed Alzahrani (محمد الزهراني)">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0e1421">
+<meta name="theme-color" content="#06132c">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -22,12 +22,14 @@
 <main id="app" hidden>
 <section id="tool" class="pad"><div class="cyh"><div><h2 id="cyT"></h2><p class="mut" id="cyG"></p></div><div class="hp s"><button type="button" class="dd" id="bA2" data-pk="a" aria-haspopup="dialog" aria-label=""><span></span><i></i></button><button type="button" class="dd" id="bC2" data-pk="c" aria-haspopup="dialog" aria-label=""><span></span><i></i></button></div></div>
 <div class="card two" id="cy"><div><h3 id="cyH"></h3><div class="rl" id="cyR"></div><svg id="cyC"></svg></div><div><h3 data-a="هل تنمو أسرع من سوقك؟" data-e="Are you growing faster than your market?">Are you growing faster than your market?</h3><label class="mut" for="own" data-a="حرّك المؤشر إلى نسبة نمو مبيعاتك من يوليو إلى ديسمبر" data-e="Move the handle to your sales growth, July to December">Move the handle to your sales growth, July to December</label><p class="ov" id="ownV"></p><input type="range" id="own" min="-30" max="60" step="0.5" value="5"><p class="ores" id="ownR" aria-live="polite"></p></div></div>
-<div class="two"><div class="card"><h3 id="rkT"></h3><p class="mut" id="rkS"></p><p id="rkT2" hidden></p><ol id="rk"></ol></div><div class="card"><h3 id="mpT"></h3><p class="mut" data-a="اضغط على مدينة في الخريطة." data-e="Select a city on the map.">Select a city on the map.</p><svg id="Mp"></svg><p class="mut sm" id="mpK"></p></div></div></section>
+<div class="two"><div class="card"><h3 id="rkT"></h3><p class="mut" id="rkS"></p><p id="rkT2" hidden></p><ol id="rk"></ol></div><div class="card"><h3 id="mpT"></h3><p class="mut" data-a="اضغط على مدينة في الخريطة." data-e="Select a city on the map.">Select a city on the map.</p><svg id="Mp"></svg><p class="mut sm" id="mpK"></p></div></div>
+<div class="card vs" id="vs"><h3 id="vsT"></h3><p class="mut" id="vsS"></p><div class="vp"><button type="button" class="dd" id="bC3" data-pk="c" aria-haspopup="dialog" aria-label=""><span></span><i></i></button><span class="mut" data-a="ضد" data-e="vs">vs</span><button type="button" class="dd" id="bD" data-pk="d" aria-haspopup="dialog" aria-label=""><span></span><i></i></button></div><div id="vsB"></div><p id="vsV" aria-live="polite"></p></div></section>
 <section id="report" class="pad"><div class="card rp"><div><h2 data-a="خذ التقرير معك" data-e="Take the report with you">Take the report with you</h2><p class="lead" id="rpS"></p><button type="button" class="cta" id="save" data-save></button><button type="button" class="ghost" id="copy"></button><p id="rpM" role="status"></p></div><div class="paper"><div class="pg"><span id="w1"></span><img id="p1" alt="" hidden></div><div class="pg"><span id="w2"></span><img id="p2" alt="" hidden></div></div></div></section>
 <section id="split" class="pad"><h2 id="spT"></h2><p class="lead" data-a="النسب من إجمالي الإنفاق. اضغط على أي سطر لترى تفاصيله." data-e="Percentages of all spending. Select a row to see what is inside it.">Percentages of all spending. Select a row to see what is inside it.</p>
 <div class="seg" id="spM" role="group"></div><div class="two" id="spB"><div id="spL" class="list"></div><div class="card" id="spD" aria-live="polite"></div></div><div class="card" id="cmB" hidden><h3 id="cmT"></h3><svg id="Cm"></svg></div><p class="note" id="spN"></p>
 <details class="dt big" id="opp"><summary data-a="قارن بينها كلها: أيها كبير وينمو بسرعة؟" data-e="Compare them all: which is large and growing fast?">Compare them all: which is large and growing fast?</summary><p class="lead" id="opS"></p><div class="seg" id="opM" role="group"></div><div class="two w"><div><div class="rl" id="opR" aria-live="polite"></div><svg id="opC"></svg></div><div class="card" id="opL"></div></div><p class="note" id="opN"></p></details></section>
-<section id="sum" class="pad"><h2 data-a="أبرز 5 نتائج" data-e="Five key findings">Five key findings</h2><p class="lead" id="sumS"></p><div id="find"></div></section>
+<section id="sum" class="pad"><h2 data-a="أبرز 6 نتائج" data-e="Six key findings">Six key findings</h2><p class="lead" id="sumS"></p><div id="find"></div></section>
+<section id="mine" class="pad"><h2 data-a="قراءتي للأرقام" data-e="My reading of the numbers">My reading of the numbers</h2><div id="mnL"></div><p class="note" id="mnN"></p></section>
 <section id="year" class="pad"><h2 data-a="متى ارتفع الإنفاق ومتى نزل؟" data-e="When did spending rise and fall?">When did spending rise and fall?</h2><p class="lead" data-a="اختر مناسبة، أو اسحب النقطة على الخط." data-e="Choose an occasion, or drag the point along the line.">Choose an occasion, or drag the point along the line.</p>
 <div class="yb"><button type="button" id="yP"></button><div class="chips" id="yE"></div></div><div class="rl" id="yR" aria-live="polite"></div><svg id="yC"></svg><div class="key" id="yK"></div><details class="dt"><summary data-a="كيف أقرأ الرسم؟" data-e="How to read this chart">How to read this chart</summary><p class="note" id="yN"></p></details></section>
 <section id="how" class="pad"><h2 data-a="المصادر والطريقة" data-e="Sources and method">Sources and method</h2><div class="pf" id="pf"></div><div id="det"></div></section>
